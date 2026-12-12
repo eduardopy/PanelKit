@@ -1,0 +1,16 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - run: dotnet test tests/PanelKit.Tests -c Release
+      - name: Render the demo under a virtual display
+        run: |
+          sudo apt-get update && sudo apt-get install -y xvfb fonts-dejavu-core
+          dotnet build samples/Demo -c Release
+          xvfb-run -a -s "-screen 0 1280x720x24" dotnet samples/Demo/bin/Release/net8.0/Demo.dll --smoke demo.png
