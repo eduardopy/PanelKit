@@ -113,4 +113,4 @@ Pulled out of the UI layer of a MonoGame game of mine and cleaned up for general
 
 ## License
 
-Not chosen yet. Add one before making the repository public.
+MIT. See [LICENSE](LICENSE).

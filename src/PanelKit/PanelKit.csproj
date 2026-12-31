@@ -8,6 +8,9 @@
     <NoWarn>$(NoWarn);CS1591;CS1573</NoWarn>
     <PackageId>PanelKit</PackageId>
     <Version>0.1.0</Version>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <Authors>eduardopy</Authors>
+    <RepositoryUrl>https://github.com/eduardopy/PanelKit</RepositoryUrl>
     <Description>Immediate-mode 2D UI plumbing for MonoGame: input that never drops a click between Update and Draw, one-owner click claiming, a letterboxed virtual canvas, text wrapping, tooltips that stay on screen, a screen stack, and a shape-and-text canvas that keeps painter's order.</Description>
     <PackageTags>monogame;ui;immediate-mode;input;gamedev;2d</PackageTags>
   </PropertyGroup>
